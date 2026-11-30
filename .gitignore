@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.log
+fallback_errors.json
+test_fallback.json
+.vscode/
+.idea/
+.DS_Store
